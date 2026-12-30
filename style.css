@@ -1,0 +1,733 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body p{
+    color: grey;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding: 25px 30px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    
+}
+
+span{
+    color: blue;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+li{
+    list-style: none;
+}
+
+li a{
+    text-decoration: none;
+    color: white;
+}
+
+li a:hover{
+    color: blue;
+}
+
+.btn-nav{
+    width: 150px;
+    padding: 7px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn-nav:hover{
+    background-color: white;
+    color: black;
+}
+
+.icon{
+    font-size: 30px;
+    color: blue;
+    display: none;
+    cursor: pointer;
+}
+
+.icon:hover{
+    border: 1px solid blue;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+/*==========Acceuil================*/
+
+#hero{
+    background-image: linear-gradient(rgb(4,9,30,0.7),rgb(4,9,30,0.7)), url(images/Acceuil.jpg);
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.hero-text{
+    width: 45%;
+    font-size: 23px;
+    animation: anime linear 1s;
+}
+
+.hero-text p{
+    margin-top: 10px;
+    font-size: 15px;
+    color: gray;
+}
+
+.btn-primary{
+    margin-top: 10px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: blue;
+    cursor: pointer;
+    color: white;
+}
+
+
+
+.btn-secondary{
+    margin-top: 10px;
+    width: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    border: solid 1px white;
+    cursor: pointer;
+    color: white;
+    background-color: black;
+}
+
+.btn-primary,
+.btn-secondary{
+    transition: 0.3s;
+}
+
+.btn-primary:hover{
+    background-color: #ffffff;
+    color: blue;
+}
+
+.btn-secondary:hover{
+    background-color: white;
+    color: black;
+}
+
+
+/* animation */
+
+@keyframes anime {
+    from{
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+
+/* ========== Service ==============*/
+#service{
+    background-color: whitesmoke;
+    padding: 100px 50px;
+}
+
+.serv-text{
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.serv-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.serv-items{
+    width: 250px;
+    height: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 14px 15px rgba(0, 0, 0, 0.08);
+}
+
+.serv-items p{
+    margin-bottom: 20px;
+}
+
+.serv-items i{
+    font-size: 30px;
+    color: blue;
+    margin-bottom: 20px;
+}
+
+.serv-items a{
+    color: blue;
+}
+
+/*=========== A propos===============*/
+#propos{
+    padding: 100px 8%;
+}
+
+.pro-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+}
+
+.pro-image{
+    width: 50%;
+    height: auto;
+}
+
+.pro-image img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 14px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+.pro-text{
+    width: 50%;
+}
+
+.pro-text h4{
+    margin-bottom: 10px;
+}
+
+.pro-text h4 span{
+    font-size: 16px;
+}
+
+.pro-text h2{
+    margin-bottom: 10px;
+    line-height: 1.2;
+    font-size: 40px;
+}
+
+.pro-text p{
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.pro-text h6{
+    margin-top: 20px;
+}
+
+.pro-text h6 i{
+    color: blue;
+    margin-right: 10px;
+}
+
+.btn-pro{
+    margin-top: 10px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: blue;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-pro:hover{
+    background-color: black;
+}
+
+
+
+/*----Statistoque--------*/
+.icone{
+    margin-top: 40px;
+    padding: 30px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.icone-items i{
+    font-size: 30px;
+    color: blue;
+    margin-bottom: 20px;
+}
+
+/* =========== Contact=============== */
+#contact{
+    background-color: whitesmoke;
+    padding: 100px 50px;
+}
+
+.con-text{
+   text-align: center; 
+   margin-bottom: 30px;
+}
+
+.con-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.con-items{
+    width: 30%;
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 14px 15px rgba(0, 0, 0, 0.08);
+}
+
+.fa-items{
+    margin: 20px;
+}
+
+.fa-items i{
+    color: blue;
+    font-size: 20px;
+}
+
+
+.formulaire{
+    width: 60%;
+    background-color: white;
+    box-shadow: 0 14px 15px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+}
+
+form{
+    display: grid;
+    padding: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+    "i1 i2"
+    "i3 i3"
+    "ta ta"
+    "bt bt";
+    gap: 9px;
+}
+
+.nom{
+    grid-area: i1;
+}
+.email{
+    grid-area: i2;
+}
+.sujet{
+    grid-area: i3;
+}
+textarea{
+    grid-area: ta;
+}
+
+input, textarea{
+    padding: 10px;
+    width: 100%;
+
+}
+
+.btn-envoie{
+    grid-area: bt;
+    width: 100%;
+    background-color: blue;
+    padding: 10px;
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-envoie:hover{
+    background-color: black;
+}
+
+.localisation{
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+iframe{
+    width: 100%;
+    height: 400px;
+   
+}
+
+
+/*============== Footer =======================-*/
+footer{
+    padding: 100px 60px;
+    background-color: black;
+    color: white;
+}
+
+footer p{
+    line-height: 1.8;
+}
+
+footer h4{
+    margin-bottom: 10px;
+}
+
+footer h4{
+    color: white;
+    cursor: pointer;
+    line-height: 1.3;
+}
+
+footer li,a{
+    color: gray;
+}
+
+.foot{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ============,Animation ============ */
+.animes{
+    opacity: 0;
+    transform: translateY(80px);
+    transition: 1s;
+}
+.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.image-anime{
+    opacity: 0;
+    transform: translateX(-80px);
+    transition: 1s;
+}
+
+.showimage{
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.text-anime{
+    opacity: 0;
+    transform: translateX(80px);
+    transition: 1s;
+}
+
+.showtext{
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+
+
+/*================ Responsive Tablette =========================*/
+
+@media screen and (max-width:780px) {
+    /*navbar*/
+    .icon{
+        display: block;
+    }
+    nav{
+        padding: 30px;
+    }
+
+    .menu{
+        position: absolute;
+        flex-direction: column;
+        right: 0;
+        top: 80px;
+        background-color: black;
+        padding: 30px;
+        align-items: center;
+        height: 100vh;
+
+        transform: translateX(100%);
+        transition:0.5s ease-in-out;
+    }
+
+    .active{
+        transform: translateX(0);
+    }
+
+
+    /* hero */
+    #hero{
+        height: 50vh;
+    }
+
+    .hero-container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .hero-text{
+        width: 90%;
+    }
+
+    .hero-text p{
+        color: gray;
+        margin-bottom: 15px;
+    }
+
+
+    /* service */
+    .serv-container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        
+    }
+
+    .serv-items{
+        width: 300px;
+        height: auto;
+    
+    }
+
+
+    /* A propos */
+    .pro-container{
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 70px;
+    }
+
+
+    .pro-image{
+        width: 100%;
+        height: auto;
+
+    }
+
+
+    .pro-text{
+        width: 100%;
+    }
+
+
+    /* footer */
+    footer{
+        padding: 60px;
+        background-color: black;
+        color: white;
+    }
+
+    .foot{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    footer div{
+        margin-top: 20px;
+        margin-bottom: 10px;
+    }
+    
+}
+
+
+
+/*================ Responsive Mobile =========================*/
+
+@media screen and (max-width:480px) {
+    /* hero */
+    #hero{
+        height: 80vh;
+    }
+
+    .hero-text{
+        width: 90%; 
+    }
+
+    .hero-text h1{
+        font-size: 25px;
+    }
+
+    .hero-text p{
+        color: gray;
+        margin-bottom: 15px;
+    }
+
+
+    /* service */
+    .serv-container{
+        display: grid;
+        grid-template-columns: 1fr;
+        
+    }
+
+    .serv-items{
+        width: 300px;
+        height: auto;
+    
+    }
+
+    .serv-text h1{
+        font-size: 10px;
+    }
+    .serv-text p{
+        font-size: 10px;
+    }
+
+
+
+
+    /* A propos */
+    .pro-container{
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 70px;
+    }
+
+
+    .pro-image{
+        width: 100%;
+        height: auto;
+
+    }
+
+
+    .pro-text{
+        width: 100%;
+    }
+
+    /*----Statistoque--------*/
+    .icone{
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+    }
+
+
+    /* =========== Contact=============== */
+    #contact{
+        background-color: whitesmoke;
+        padding: 100px 50px;
+    }
+
+    .con-text{
+    text-align: center; 
+    margin-bottom: 30px;
+    }
+
+    .con-container{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .con-text h1{
+        font-size: 15px;
+    }
+    .con-items{
+        width: 100%;
+    }
+
+
+    .formulaire{
+        width: 100%;
+    }
+
+    form{
+        display: grid;
+        padding: 20px;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "i1" 
+        "i2"
+        "i3" 
+        "i3"
+        "ta"
+        "bt";
+        gap: 9px;
+    }
+
+     /* footer */
+
+    .foot{
+        display: grid;
+        grid-template-columns: 1fr ;
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
